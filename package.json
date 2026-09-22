@@ -68,14 +68,6 @@
     "color": "#0C0F16",
     "theme": "dark"
   },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/mucahitimre/md-auto-reopen.git"
-  },
-  "homepage": "https://github.com/mucahitimre/md-auto-reopen#readme",
-  "bugs": {
-    "url": "https://github.com/mucahitimre/md-auto-reopen/issues"
-  },
   "keywords": [
     "markdown",
     "md",
@@ -95,5 +87,6 @@
       "supported": "limited",
       "description": "Only file: URIs are handled."
     }
-  }
+  },
+  "qna": false
 }
