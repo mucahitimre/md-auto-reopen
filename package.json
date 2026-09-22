@@ -3,7 +3,7 @@
   "displayName": "Markdown Auto Reopen",
   "description": "Opens Markdown in your configured Markdown editor even when another extension opens it as plain text and bypasses workbench.editorAssociations.",
   "version": "0.0.1",
-  "publisher": "micodev",
+  "publisher": "mucahitimre",
   "author": {
     "name": "Mücahit İmre"
   },
