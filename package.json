@@ -42,8 +42,8 @@
         },
         "mdAutoReopen.viewType": {
           "type": "string",
-          "default": "vscode.markdown.preview.editor",
-          "description": "Hedef editor viewType. VS Code yerlesik markdown editoru: vscode.markdown.preview.editor"
+          "default": "vscode.markdown.editor",
+          "description": "Target editor view type. Built-in options: vscode.markdown.editor (editable Markdown Editor) or vscode.markdown.preview.editor (read-only Markdown Preview). Any custom editor that handles Markdown works."
         },
         "mdAutoReopen.excludeGlobs": {
           "type": "array",

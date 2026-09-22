@@ -1,5 +1,11 @@
 # Change Log
 
+## 0.0.2
+
+* Default target is now `vscode.markdown.editor` (the editable **Markdown Editor**) instead
+  of `vscode.markdown.preview.editor` (the read-only **Markdown Preview**) — the two are
+  easy to confuse, and the editable one is what most people configure.
+
 ## 0.0.1
 
 * First release.

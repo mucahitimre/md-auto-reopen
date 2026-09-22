@@ -8,7 +8,7 @@ VS Code lets you pick which editor opens a file type:
 
 ```jsonc
 "workbench.editorAssociations": {
-  "*.md": "vscode.markdown.preview.editor"
+  "*.md": "vscode.markdown.editor"
 }
 ```
 
@@ -42,7 +42,7 @@ Markdown editor, the extension stops touching it until every tab for that file i
 Set the target editor association yourself, e.g. for the built-in Markdown editor:
 
 ```jsonc
-"workbench.editorAssociations": { "*.md": "vscode.markdown.preview.editor" }
+"workbench.editorAssociations": { "*.md": "vscode.markdown.editor" }
 ```
 
 The extension defaults to that same view type, so both paths — manual and extension-driven —
@@ -53,7 +53,7 @@ end up in the same editor.
 | Setting | Default | Description |
 |---|---|---|
 | `mdAutoReopen.enabled` | `true` | Master switch. |
-| `mdAutoReopen.viewType` | `vscode.markdown.preview.editor` | Target editor view type. Any custom editor that handles Markdown works. |
+| `mdAutoReopen.viewType` | `vscode.markdown.editor` | Target editor view type. VS Code ships two: `vscode.markdown.editor` (the editable **Markdown Editor**) and `vscode.markdown.preview.editor` (the read-only **Markdown Preview**). Any custom editor that handles Markdown works. |
 | `mdAutoReopen.excludeGlobs` | `["**/node_modules/**"]` | Files to never touch. |
 | `mdAutoReopen.closeGraceMs` | `500` | How long to wait after a tab closes before forgetting the file. Switching to the source view closes and reopens the tab, so a small grace period is needed to tell that apart from a real close. |
 
