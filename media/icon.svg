@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#232B3B"/>
+      <stop offset="1" stop-color="#0C0F16"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" fill="url(#bg)"/>
+  <!-- markdown mark -->
+  <rect x="14" y="28" width="100" height="58" rx="12" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+  <g stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M32 72 V50 L45 63 L58 50 V72"/>
+    <path d="M80 48 V70"/>
+    <path d="M70 61 L80 71 L90 61"/>
+  </g>
+  <!-- auto-reopen rozeti -->
+  <circle cx="98" cy="98" r="25" fill="#0C0F16"/>
+  <circle cx="98" cy="98" r="20" fill="#3B9EFF"/>
+  <g fill="none" stroke="#0C0F16" stroke-width="4.4" stroke-linecap="round">
+    <path d="M97 87.5 A 10.5 10.5 0 1 1 87.5 98"/>
+  </g>
+  <path d="M96.5 82.2 L104.5 87.6 L96.5 92.8 Z" fill="#0C0F16"/>
+</svg>

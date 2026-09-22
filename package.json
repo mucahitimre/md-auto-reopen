@@ -1,0 +1,99 @@
+{
+  "name": "md-auto-reopen",
+  "displayName": "Markdown Auto Reopen",
+  "description": "Opens Markdown in your configured Markdown editor even when another extension opens it as plain text and bypasses workbench.editorAssociations.",
+  "version": "0.0.1",
+  "publisher": "mico",
+  "author": {
+    "name": "Mücahit İmre"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "mdAutoReopen.toggle",
+        "title": "Toggle Auto Reopen",
+        "category": "Markdown Auto Reopen"
+      },
+      {
+        "command": "mdAutoReopen.openSource",
+        "title": "Open Source (without auto reopen)",
+        "category": "Markdown Auto Reopen"
+      }
+    ],
+    "configuration": {
+      "title": "Markdown Auto Reopen",
+      "properties": {
+        "mdAutoReopen.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Text editor olarak acilan markdown dosyalarini otomatik olarak markdown editorune cevir."
+        },
+        "mdAutoReopen.viewType": {
+          "type": "string",
+          "default": "vscode.markdown.preview.editor",
+          "description": "Hedef editor viewType. VS Code yerlesik markdown editoru: vscode.markdown.preview.editor"
+        },
+        "mdAutoReopen.excludeGlobs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "**/node_modules/**"
+          ],
+          "description": "Bu glob'lara uyan dosyalara dokunma."
+        },
+        "mdAutoReopen.closeGraceMs": {
+          "type": "number",
+          "default": 500,
+          "description": "Sekme kapandiktan sonra 'bu dosya ile isim bitti' demeden once beklenecek sure (ms). Kalem ikonuyla kaynaga gecis sirasinda sekme kapanip yeniden acildigi icin gerekli."
+        }
+      }
+    }
+  },
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#0C0F16",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mucahitimre/md-auto-reopen.git"
+  },
+  "homepage": "https://github.com/mucahitimre/md-auto-reopen#readme",
+  "bugs": {
+    "url": "https://github.com/mucahitimre/md-auto-reopen/issues"
+  },
+  "keywords": [
+    "markdown",
+    "md",
+    "editor associations",
+    "preview",
+    "reopen",
+    "custom editor",
+    "showTextDocument",
+    "claude code",
+    "copilot"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": {
+      "supported": "limited",
+      "description": "Only file: URIs are handled."
+    }
+  }
+}

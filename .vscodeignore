@@ -1,0 +1,4 @@
+.vscode/**
+media/icon.html
+**/*.vsix
+.gitignore
