@@ -78,6 +78,13 @@ If a link points at a specific line (`notes.md:42`), that line is lost on conver
 Markdown editor takes no line anchor. Disable the extension if you rely on line links more
 than on rendered Markdown.
 
+## Source and issues
+
+Source code: [github.com/mucahitimre/md-auto-reopen](https://github.com/mucahitimre/md-auto-reopen).
+Bugs and ideas: [issues](https://github.com/mucahitimre/md-auto-reopen/issues).
+
+Also by the same author: [Shift Reveal](https://marketplace.visualstudio.com/items?itemName=mucahitimre.shift-reveal) — Shift + click a file link to reveal it in File Explorer instead of opening a tab.
+
 ## License
 
 MIT

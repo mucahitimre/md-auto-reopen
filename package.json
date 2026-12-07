@@ -2,7 +2,7 @@
   "name": "md-auto-reopen",
   "displayName": "Markdown Auto Reopen",
   "description": "Opens Markdown in your configured Markdown editor even when another extension opens it as plain text and bypasses workbench.editorAssociations.",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "publisher": "mucahitimre",
   "author": {
     "name": "Mücahit İmre"
@@ -38,7 +38,7 @@
         "mdAutoReopen.enabled": {
           "type": "boolean",
           "default": true,
-          "description": "Text editor olarak acilan markdown dosyalarini otomatik olarak markdown editorune cevir."
+          "description": "Automatically reopen Markdown files that were opened in the plain text editor in your Markdown editor."
         },
         "mdAutoReopen.viewType": {
           "type": "string",
@@ -53,12 +53,12 @@
           "default": [
             "**/node_modules/**"
           ],
-          "description": "Bu glob'lara uyan dosyalara dokunma."
+          "description": "Never touch files that match these globs."
         },
         "mdAutoReopen.closeGraceMs": {
           "type": "number",
           "default": 500,
-          "description": "Sekme kapandiktan sonra 'bu dosya ile isim bitti' demeden once beklenecek sure (ms). Kalem ikonuyla kaynaga gecis sirasinda sekme kapanip yeniden acildigi icin gerekli."
+          "description": "How long to wait after a tab closes before the file counts as closed (ms). Needed because switching to the source view closes the tab and opens a new one."
         }
       }
     }
@@ -88,5 +88,12 @@
       "description": "Only file: URIs are handled."
     }
   },
-  "qna": false
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mucahitimre/md-auto-reopen.git"
+  },
+  "homepage": "https://github.com/mucahitimre/md-auto-reopen#readme",
+  "bugs": {
+    "url": "https://github.com/mucahitimre/md-auto-reopen/issues"
+  }
 }

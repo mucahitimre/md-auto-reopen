@@ -1,5 +1,10 @@
 # Change Log
 
+## 0.0.3
+
+* Source code is public: GitHub repository linked from the Marketplace page.
+* Setting descriptions in English.
+
 ## 0.0.2
 
 * Default target is now `vscode.markdown.editor` (the editable **Markdown Editor**) instead

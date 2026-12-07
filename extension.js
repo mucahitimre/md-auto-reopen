@@ -157,7 +157,7 @@ function activate(context) {
     vscode.commands.registerCommand("mdAutoReopen.toggle", () => {
       sessionEnabled = !sessionEnabled;
       vscode.window.showInformationMessage(
-        "Markdown Auto Reopen: " + (sessionEnabled ? "acik" : "kapali (bu pencere icin)")
+        "Markdown Auto Reopen: " + (sessionEnabled ? "on" : "off (this window)")
       );
     }),
 
