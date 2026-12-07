@@ -1,5 +1,9 @@
 # Change Log
 
+## 0.0.4
+
+* README rewritten: icon, badges, install and setup sections.
+
 ## 0.0.3
 
 * Source code is public: GitHub repository linked from the Marketplace page.
